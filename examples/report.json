@@ -1,0 +1,551 @@
+{
+  "tool": "crispr-guide-rna-scorer",
+  "version": "1.0.0",
+  "note": "Heuristic educational score; not a validated efficacy predictor. See docs/RESEARCH.md.",
+  "summary": {
+    "targetRecords": [
+      {
+        "id": "synthetic_target_1",
+        "length": 221
+      },
+      {
+        "id": "synthetic_target_2",
+        "length": 56
+      }
+    ],
+    "totalGuides": 13,
+    "backgroundRecords": [
+      {
+        "id": "synthetic_background",
+        "length": 254
+      }
+    ],
+    "offTargetMaxMismatches": 3,
+    "topGuide": "GACATCGTACCTGAAGTACG",
+    "topScore": 74
+  },
+  "guides": [
+    {
+      "recordId": "synthetic_target_1",
+      "strand": "+",
+      "start": 0,
+      "end": 20,
+      "pam": "AGG",
+      "pamType": "NGG",
+      "spacer": "GACATCGTACCTGAAGTACG",
+      "score": 74,
+      "gcContent": 0.5,
+      "longestHomopolymer": 2,
+      "selfComplement": 5,
+      "breakdown": {
+        "base": 40,
+        "gc": 20,
+        "seedGc": 8,
+        "position": 12,
+        "homopolymer": 0,
+        "polyT": 0,
+        "dinucleotide": 0,
+        "hairpin": -6
+      },
+      "rank": 1,
+      "offTargetCount": 6,
+      "highRiskCount": 3,
+      "maxOffTargetRisk": 90,
+      "offTargets": [
+        {
+          "recordId": "synthetic_background",
+          "strand": "+",
+          "start": 33,
+          "end": 53,
+          "candidateSpacer": "AACATCGTACCTGAAGTACG",
+          "pam": "TGG",
+          "pamType": "NGG",
+          "mismatches": 1,
+          "mismatchPositions": [
+            1
+          ],
+          "risk": 90,
+          "riskBand": "high"
+        },
+        {
+          "recordId": "synthetic_background",
+          "strand": "-",
+          "start": 201,
+          "end": 221,
+          "candidateSpacer": "CACATCGTACCTGAAGTACG",
+          "pam": "AGG",
+          "pamType": "NGG",
+          "mismatches": 1,
+          "mismatchPositions": [
+            1
+          ],
+          "risk": 90,
+          "riskBand": "high"
+        },
+        {
+          "recordId": "synthetic_background",
+          "strand": "+",
+          "start": 99,
+          "end": 119,
+          "candidateSpacer": "GTCAACGTACCTGAAGTACG",
+          "pam": "AGG",
+          "pamType": "NGG",
+          "mismatches": 2,
+          "mismatchPositions": [
+            2,
+            5
+          ],
+          "risk": 80,
+          "riskBand": "high"
+        },
+        {
+          "recordId": "synthetic_background",
+          "strand": "+",
+          "start": 66,
+          "end": 86,
+          "candidateSpacer": "GACATCGTACCTGAAGTACA",
+          "pam": "CGG",
+          "pamType": "NGG",
+          "mismatches": 1,
+          "mismatchPositions": [
+            20
+          ],
+          "risk": 65,
+          "riskBand": "medium"
+        },
+        {
+          "recordId": "synthetic_background",
+          "strand": "+",
+          "start": 132,
+          "end": 152,
+          "candidateSpacer": "GATATCGTACCTGAAGTACG",
+          "pam": "AAG",
+          "pamType": "NAG",
+          "mismatches": 1,
+          "mismatchPositions": [
+            3
+          ],
+          "risk": 45,
+          "riskBand": "medium"
+        },
+        {
+          "recordId": "synthetic_background",
+          "strand": "+",
+          "start": 165,
+          "end": 185,
+          "candidateSpacer": "GACATCGTACCTGAAATATA",
+          "pam": "AGG",
+          "pamType": "NGG",
+          "mismatches": 3,
+          "mismatchPositions": [
+            16,
+            19,
+            20
+          ],
+          "risk": 0,
+          "riskBand": "low"
+        }
+      ]
+    },
+    {
+      "recordId": "synthetic_target_1",
+      "strand": "+",
+      "start": 165,
+      "end": 185,
+      "pam": "AGG",
+      "pamType": "NGG",
+      "spacer": "GAGTCCGAGCAGAAGAAGAA",
+      "score": 71,
+      "gcContent": 0.5,
+      "longestHomopolymer": 2,
+      "selfComplement": 0,
+      "breakdown": {
+        "base": 40,
+        "gc": 20,
+        "seedGc": 4,
+        "position": 7,
+        "homopolymer": 0,
+        "polyT": 0,
+        "dinucleotide": 0,
+        "hairpin": 0
+      },
+      "rank": 2,
+      "offTargetCount": 0,
+      "highRiskCount": 0,
+      "maxOffTargetRisk": 0,
+      "offTargets": []
+    },
+    {
+      "recordId": "synthetic_target_1",
+      "strand": "-",
+      "start": 201,
+      "end": 221,
+      "pam": "AGG",
+      "pamType": "NGG",
+      "spacer": "GCTAACGGTTCAGCTAACGT",
+      "score": 66,
+      "gcContent": 0.5,
+      "longestHomopolymer": 2,
+      "selfComplement": 0,
+      "breakdown": {
+        "base": 40,
+        "gc": 20,
+        "seedGc": 8,
+        "position": -1,
+        "homopolymer": 0,
+        "polyT": 0,
+        "dinucleotide": -1,
+        "hairpin": 0
+      },
+      "rank": 3,
+      "offTargetCount": 0,
+      "highRiskCount": 0,
+      "maxOffTargetRisk": 0,
+      "offTargets": []
+    },
+    {
+      "recordId": "synthetic_target_1",
+      "strand": "-",
+      "start": 37,
+      "end": 57,
+      "pam": "AGG",
+      "pamType": "NGG",
+      "spacer": "TCCAAGTCAGTCAGTCAGTC",
+      "score": 66,
+      "gcContent": 0.5,
+      "longestHomopolymer": 2,
+      "selfComplement": 0,
+      "breakdown": {
+        "base": 40,
+        "gc": 20,
+        "seedGc": 8,
+        "position": -2,
+        "homopolymer": 0,
+        "polyT": 0,
+        "dinucleotide": 0,
+        "hairpin": 0
+      },
+      "rank": 4,
+      "offTargetCount": 0,
+      "highRiskCount": 0,
+      "maxOffTargetRisk": 0,
+      "offTargets": []
+    },
+    {
+      "recordId": "synthetic_target_1",
+      "strand": "+",
+      "start": 33,
+      "end": 53,
+      "pam": "TGG",
+      "pamType": "NGG",
+      "spacer": "ACCTGACTGACTGACTGACT",
+      "score": 63,
+      "gcContent": 0.5,
+      "longestHomopolymer": 2,
+      "selfComplement": 0,
+      "breakdown": {
+        "base": 40,
+        "gc": 20,
+        "seedGc": 8,
+        "position": -5,
+        "homopolymer": 0,
+        "polyT": 0,
+        "dinucleotide": 0,
+        "hairpin": 0
+      },
+      "rank": 5,
+      "offTargetCount": 0,
+      "highRiskCount": 0,
+      "maxOffTargetRisk": 0,
+      "offTargets": []
+    },
+    {
+      "recordId": "synthetic_target_2",
+      "strand": "+",
+      "start": 0,
+      "end": 20,
+      "pam": "TGG",
+      "pamType": "NGG",
+      "spacer": "CGTACGTAGCTAGCTACGTA",
+      "score": 61,
+      "gcContent": 0.5,
+      "longestHomopolymer": 1,
+      "selfComplement": 9,
+      "breakdown": {
+        "base": 40,
+        "gc": 20,
+        "seedGc": 8,
+        "position": 3,
+        "homopolymer": 0,
+        "polyT": 0,
+        "dinucleotide": 0,
+        "hairpin": -10
+      },
+      "rank": 6,
+      "offTargetCount": 0,
+      "highRiskCount": 0,
+      "maxOffTargetRisk": 0,
+      "offTargets": []
+    },
+    {
+      "recordId": "synthetic_target_2",
+      "strand": "-",
+      "start": 36,
+      "end": 56,
+      "pam": "CGG",
+      "pamType": "NGG",
+      "spacer": "GATCGTACGATCGATCGATC",
+      "score": 60,
+      "gcContent": 0.5,
+      "longestHomopolymer": 1,
+      "selfComplement": 6,
+      "breakdown": {
+        "base": 40,
+        "gc": 20,
+        "seedGc": 8,
+        "position": 2,
+        "homopolymer": 0,
+        "polyT": 0,
+        "dinucleotide": 0,
+        "hairpin": -10
+      },
+      "rank": 7,
+      "offTargetCount": 0,
+      "highRiskCount": 0,
+      "maxOffTargetRisk": 0,
+      "offTargets": []
+    },
+    {
+      "recordId": "synthetic_target_1",
+      "strand": "-",
+      "start": 12,
+      "end": 32,
+      "pam": "AGG",
+      "pamType": "NGG",
+      "spacer": "TATATATATCCTCGTACTTC",
+      "score": 51,
+      "gcContent": 0.3,
+      "longestHomopolymer": 2,
+      "selfComplement": 4,
+      "breakdown": {
+        "base": 40,
+        "gc": 10,
+        "seedGc": 8,
+        "position": -2,
+        "homopolymer": 0,
+        "polyT": 0,
+        "dinucleotide": -2,
+        "hairpin": -3
+      },
+      "rank": 8,
+      "offTargetCount": 4,
+      "highRiskCount": 2,
+      "maxOffTargetRisk": 80,
+      "offTargets": [
+        {
+          "recordId": "synthetic_background",
+          "strand": "-",
+          "start": 45,
+          "end": 65,
+          "candidateSpacer": "TATATATATCCACGTACTTC",
+          "pam": "AGG",
+          "pamType": "NGG",
+          "mismatches": 1,
+          "mismatchPositions": [
+            12
+          ],
+          "risk": 80,
+          "riskBand": "high"
+        },
+        {
+          "recordId": "synthetic_background",
+          "strand": "-",
+          "start": 144,
+          "end": 164,
+          "candidateSpacer": "TATATATATCTTCGTACTTC",
+          "pam": "AGG",
+          "pamType": "NGG",
+          "mismatches": 1,
+          "mismatchPositions": [
+            11
+          ],
+          "risk": 80,
+          "riskBand": "high"
+        },
+        {
+          "recordId": "synthetic_background",
+          "strand": "-",
+          "start": 78,
+          "end": 98,
+          "candidateSpacer": "TATATATATCCGTGTACTTC",
+          "pam": "AGG",
+          "pamType": "NGG",
+          "mismatches": 2,
+          "mismatchPositions": [
+            12,
+            13
+          ],
+          "risk": 60,
+          "riskBand": "medium"
+        },
+        {
+          "recordId": "synthetic_background",
+          "strand": "-",
+          "start": 177,
+          "end": 197,
+          "candidateSpacer": "TATATATATCCTTATATTTC",
+          "pam": "AGG",
+          "pamType": "NGG",
+          "mismatches": 3,
+          "mismatchPositions": [
+            13,
+            14,
+            17
+          ],
+          "risk": 25,
+          "riskBand": "low"
+        }
+      ]
+    },
+    {
+      "recordId": "synthetic_target_1",
+      "strand": "-",
+      "start": 172,
+      "end": 192,
+      "pam": "CGG",
+      "pamType": "NGG",
+      "spacer": "ATATCCTTTCTTCTTCTGCT",
+      "score": 47,
+      "gcContent": 0.35,
+      "longestHomopolymer": 3,
+      "selfComplement": 0,
+      "breakdown": {
+        "base": 40,
+        "gc": 15,
+        "seedGc": 8,
+        "position": -5,
+        "homopolymer": 0,
+        "polyT": -5,
+        "dinucleotide": -6,
+        "hairpin": 0
+      },
+      "rank": 9,
+      "offTargetCount": 0,
+      "highRiskCount": 0,
+      "maxOffTargetRisk": 0,
+      "offTargets": []
+    },
+    {
+      "recordId": "synthetic_target_2",
+      "strand": "+",
+      "start": 14,
+      "end": 34,
+      "pam": "CGG",
+      "pamType": "NGG",
+      "spacer": "TACGTATGGATATATATATC",
+      "score": 34,
+      "gcContent": 0.25,
+      "longestHomopolymer": 2,
+      "selfComplement": 6,
+      "breakdown": {
+        "base": 40,
+        "gc": 5,
+        "seedGc": 0,
+        "position": -2,
+        "homopolymer": 0,
+        "polyT": 0,
+        "dinucleotide": 1,
+        "hairpin": -10
+      },
+      "rank": 10,
+      "offTargetCount": 0,
+      "highRiskCount": 0,
+      "maxOffTargetRisk": 0,
+      "offTargets": []
+    },
+    {
+      "recordId": "synthetic_target_1",
+      "strand": "+",
+      "start": 66,
+      "end": 86,
+      "pam": "AGG",
+      "pamType": "NGG",
+      "spacer": "GCGCGCGCGCGCGCGCGCGC",
+      "score": 32,
+      "gcContent": 1,
+      "longestHomopolymer": 1,
+      "selfComplement": 10,
+      "breakdown": {
+        "base": 40,
+        "gc": 0,
+        "seedGc": 0,
+        "position": 2,
+        "homopolymer": 0,
+        "polyT": 0,
+        "dinucleotide": 0,
+        "hairpin": -10
+      },
+      "rank": 11,
+      "offTargetCount": 0,
+      "highRiskCount": 0,
+      "maxOffTargetRisk": 0,
+      "offTargets": []
+    },
+    {
+      "recordId": "synthetic_target_1",
+      "strand": "+",
+      "start": 99,
+      "end": 119,
+      "pam": "CGG",
+      "pamType": "NGG",
+      "spacer": "TTTTGCTAACGTAGCTAGCA",
+      "score": 31,
+      "gcContent": 0.4,
+      "longestHomopolymer": 4,
+      "selfComplement": 5,
+      "breakdown": {
+        "base": 40,
+        "gc": 20,
+        "seedGc": 8,
+        "position": 3,
+        "homopolymer": -8,
+        "polyT": -20,
+        "dinucleotide": -6,
+        "hairpin": -6
+      },
+      "rank": 12,
+      "offTargetCount": 0,
+      "highRiskCount": 0,
+      "maxOffTargetRisk": 0,
+      "offTargets": []
+    },
+    {
+      "recordId": "synthetic_target_1",
+      "strand": "+",
+      "start": 132,
+      "end": 152,
+      "pam": "AGG",
+      "pamType": "NGG",
+      "spacer": "ATATATATATATATATATAT",
+      "score": 25,
+      "gcContent": 0,
+      "longestHomopolymer": 1,
+      "selfComplement": 10,
+      "breakdown": {
+        "base": 40,
+        "gc": 0,
+        "seedGc": 0,
+        "position": -5,
+        "homopolymer": 0,
+        "polyT": 0,
+        "dinucleotide": 0,
+        "hairpin": -10
+      },
+      "rank": 13,
+      "offTargetCount": 0,
+      "highRiskCount": 0,
+      "maxOffTargetRisk": 0,
+      "offTargets": []
+    }
+  ]
+}

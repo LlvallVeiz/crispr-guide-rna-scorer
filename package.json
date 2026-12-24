@@ -1,0 +1,28 @@
+{
+  "bin": {
+    "crispr-guide-rna-scorer": "src/cli.js"
+  },
+  "description": "Find, score and rank SpCas9 CRISPR guide RNAs from a DNA sequence (FASTA), with a transparent heuristic score and a simple position-weighted off-target scan. Zero dependencies.",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "crispr",
+    "cas9",
+    "guide-rna",
+    "sgrna",
+    "bioinformatics",
+    "genome-editing",
+    "off-target",
+    "fasta"
+  ],
+  "license": "MIT",
+  "main": "src/index.js",
+  "name": "crispr-guide-rna-scorer",
+  "scripts": {
+    "preview": "python3 tools/make_preview.py",
+    "scan:example": "node src/cli.js scan --input examples/target.fasta --background examples/background.fasta",
+    "test": "node --test tests/*.test.js"
+  },
+  "version": "1.0.0"
+}
